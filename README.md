@@ -5,7 +5,7 @@ I am a **BSc (Hons) Software Engineering undergraduate** at Lanka Nippon BizTech
 - 🔭 **Currently exploring:** Full-Stack Web Engineering, Relational Database Security (PostgreSQL RLS), and Applied Cybersecurity
 - 📄 **Research:** *"Real-Time Phishing Detection Using An AI-Driven Browser Extension"* — Presented at the **2nd JASPER Research Symposium 2026**
 - 💼 **Open to:** Software Engineering Internships
-- 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/sithum-randunuge-63a68a237) · [GitHub](https://github.com/Sithum77)
+- 📫 **Connect:** [LinkedIn](www.linkedin.com/in/sithum-nimhan-randunuge) · [GitHub](https://github.com/Sithum77)
 
 ---
 
